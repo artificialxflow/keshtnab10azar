@@ -1,0 +1,71 @@
+@import "tailwindcss";
+@import "tw-animate-css";
+
+@font-face {
+  font-family: 'Shabnam';
+  src: url('/fonts/Shabnam-Regular.woff2') format('woff2');
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'Shabnam';
+  src: url('/fonts/Shabnam-Medium.woff2') format('woff2');
+  font-weight: 500;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'Shabnam';
+  src: url('/fonts/Shabnam-Bold.woff2') format('woff2');
+  font-weight: 700;
+  font-style: normal;
+  font-display: swap;
+}
+
+@theme inline {
+  --font-sans: 'Shabnam', system-ui, -apple-system, sans-serif;
+  --color-brand-primary: #14532D;
+  --color-brand-primary-hover: #0F4223;
+  --color-brand-accent: #D97706;
+  --color-brand-accent-hover: #B45309;
+  --color-brand-bg: #FAFAF9;
+  --color-brand-surface: #FFFFFF;
+  --color-brand-border: #E7E5E4;
+  --color-brand-text: #1C1917;
+  --color-brand-muted: #57534E;
+}
+
+html,
+body {
+  font-family: 'Shabnam', system-ui, -apple-system, sans-serif;
+  background-color: #FAFAF9;
+  color: #1C1917;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  letter-spacing: 0;
+}
+
+input,
+button,
+select,
+textarea {
+  font-family: 'Shabnam', system-ui, -apple-system, sans-serif;
+  letter-spacing: 0;
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}
